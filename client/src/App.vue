@@ -1,6 +1,5 @@
 <script setup>
 import { RouterLink, RouterView } from 'vue-router'
-import Nope from './Nope.vue'
 </script>
 
 <template>
